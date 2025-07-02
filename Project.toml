@@ -1,0 +1,13 @@
+name = "TREXIO"
+uuid = "09682976-196b-43e2-b0ea-2113ca44a377"
+authors = ["v1j4y <vijay.gopal.c@gmail.com> and contributors"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
